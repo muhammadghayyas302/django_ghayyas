@@ -1,0 +1,233 @@
+{% extends "base.html" %}
+{% block title %}team{% endblock title %}
+{% block body %}
+
+{% load static %}
+
+<style>
+  /* 🔥 Continuous Animated Text */
+  .animated-text h1,
+  .animated-text h2 {
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 0 0 10px #ff0000;
+    animation: glowChange 3s infinite alternate ease-in-out;
+  }
+
+  @keyframes glowChange {
+    0% {
+      color: #ffffff;
+      text-shadow: 0 0 10px #ff0000;
+    }
+    50% {
+      color: #ff0000;
+      text-shadow: 0 0 20px #ff0000, 0 0 30px #ff3300;
+    }
+    100% {
+      color: #ff9900;
+      text-shadow: 0 0 20px #ff6600, 0 0 40px #ff3300;
+    }
+  }
+
+  /* 🎥 Background Video Wrapper */
+  .video-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.85;
+    z-index: -1;
+  }
+
+  /* Team Section */
+  .team-section {
+    position: relative;
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 40px 20px;
+    color: white;
+    text-align: center;
+  }
+
+  .team-card {
+    background: #111;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+    transition: 0.4s ease-in-out;
+  }
+
+  .team-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.9);
+  }
+
+  .team-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+
+  .team-card h3 {
+    margin-bottom: 10px;
+    color: #ff3333;
+    text-shadow: 0 0 10px #ff0000;
+  }
+
+  .animated-line-full {
+    width: 2px;
+    background-color: #ff0000;
+    animation: glowChange 3s infinite alternate ease-in-out;
+  }
+
+  .team-columns {
+    display: flex;
+    position: relative;
+  }
+
+  .team-columns .left-column,
+  .team-columns .right-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .team-columns .right-column {
+    text-align: center;
+  }
+
+  .team-columns .line {
+    margin: 0 15px;
+  }
+</style>
+
+<div class="video-wrapper">
+  <!-- 🎥 Background Video -->
+  <video autoplay muted loop class="video-background">
+    <source src="{% static 'videos/215433.mp4' %}" type="video/mp4">
+  </video>
+
+  <!-- ✅ Team Section -->
+  <div class="team-section">
+    <div class="position-relative text-center" style="padding: 20px;">
+      <!-- Text Block -->
+      <div class="animated-text" style="position: relative; z-index: 1; text-align: center; margin-top: 20px;">
+        <h1>Welcome To Our Guild</h1>
+        <h2>"REX-ESPORTS Awaits Your Arrival!"</h2>
+      </div>
+    </div>
+
+    <div class="row">
+      <!-- Team 1 -->
+      <div class="col-md-6">
+        <div class="team-card">
+          <h3>TEAM 1</h3>
+          <img src="{% static 'pics/hello.jpg' %}" alt="Team 1" style="height: 250px; object-fit: contain;">
+          <div class="team-columns">
+            <div class="left-column">
+              <div> REX-UNKNOWN!</div>
+              <div> REX-HOTSHOT!</div>
+              <div> REX-WASSANA!</div>
+              <div> veer-KHANI</div>
+              <div> REX-JADOON!</div>
+            </div>
+            <div class="line animated-line-full"></div>
+            <div class="right-column">
+              <div>UID = 2163350946</div>
+              <div>UID = 1847231034</div>
+              <div>UID = 8280850612</div>
+              <div>UID = 7469569526</div>
+              <div style="padding-right: 8px;">UID = 435664169</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team 2 -->
+      <div class="col-md-6">
+        <div class="team-card">
+          <h3>TEAM 2</h3>
+          <img src="{% static 'pics/hehe.jpg' %}" alt="Team 2" style="height: 250px; object-fit: contain;">
+          <div class="team-columns">
+            <div class="left-column">
+              <div> REX-RAIDER?</div>
+              <div> REX-BADSHAH</div>
+              <div> REX-TEZ</div>
+              <div> OLROX</div>
+            </div>
+            <div class="line animated-line-full"></div>
+            <div class="right-column">
+              <div>UID = 3082455819</div>
+              <div>UID = 3040319754</div>
+              <div>UID = 7137338145</div>
+              <div>UID = 2147560028</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <!-- Team 3 -->
+      <div class="col-md-6">
+        <div class="team-card">
+          <h3>TEAM 3</h3>
+          <img src="{% static 'pics/team3.jpg' %}" alt="Team 3">
+          <div class="team-columns">
+            <div class="left-column">
+              <div>Player 1</div>
+              <div>Player 2</div>
+              <div>Player 3</div>
+              <div>Player 4</div>
+            </div>
+            <div class="line animated-line-full"></div>
+            <div class="right-column">
+              <div>UID = --</div>
+              <div>UID = --</div>
+              <div>UID = --</div>
+              <div>UID = --</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team 4 -->
+      <div class="col-md-6">
+        <div class="team-card">
+          <h3>TEAM 4</h3>
+          <img src="{% static 'pics/team4.jpg' %}" alt="Team 4">
+          <div class="team-columns">
+            <div class="left-column">
+              <div>Player 1</div>
+              <div>Player 2</div>
+              <div>Player 3</div>
+              <div>Player 4</div>
+            </div>
+            <div class="line animated-line-full"></div>
+            <div class="right-column">
+              <div>UID = --</div>
+              <div>UID = --</div>
+              <div>UID = --</div>
+              <div>UID = --</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div> <!-- team-section end -->
+</div> <!-- video-wrapper end -->
+
+{% endblock body %}

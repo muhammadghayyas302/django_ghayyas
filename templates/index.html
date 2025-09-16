@@ -1,0 +1,277 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Home{% endblock title %}
+{% block body %}
+
+<div class="position-relative text-center">
+  <div class="position-relative text-center">
+    <!-- Background Image -->
+    <img src="{% static 'pics/d575b3a0640148dc311b0846630cbf89.jpg' %}" class="d-block w-100">
+
+    <!-- Text Block -->
+    <div class="animated-text">
+      <h1>Dear Warriors, Welcome to the Battlegrounds of Free Fire!</h1>
+      <h2>My Name Is Ghayyas, And Together, We Rise As Champions.</h2>
+      <h2>Join Us — REX-ESPORTS Awaits You!</h2>
+    </div>
+  </div>
+
+  <style>
+    .animated-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      text-align: center;
+      animation: fadeInOut 4s infinite;
+    }
+
+    @keyframes fadeInOut {
+      0%, 100% { opacity: 0; }
+      50% { opacity: 1; }
+    }
+
+    /* ✅ Mobile Fix for Animated Text */
+    @media (max-width: 768px) {
+      .animated-text h1 {
+        font-size: 20px;
+        line-height: 1.4;
+      }
+
+      .animated-text h2 {
+        font-size: 14px;
+        line-height: 1.3;
+      }
+
+      .animated-text {
+        top: 40%;
+        padding: 0 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .animated-text h1 {
+        font-size: 16px;
+      }
+
+      .animated-text h2 {
+        font-size: 12px;
+      }
+
+      .animated-text {
+        top: 50%;
+      }
+    }
+  </style>
+</div>
+
+
+<!-- Carousel Section -->
+<div id="carouselExampleCaptions" class="carousel slide position-relative" data-bs-ride="carousel" data-bs-interval="2000">
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="carousel-bg">
+        <img src="{% static 'pics/c183eba8545abc233e07edce55dcfa1a.jpg' %}" alt="...">
+      </div>
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Get Ready Warriors </h5>
+        <p>The Battle Has Just Begun!</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="carousel-bg">
+        <img src="https://i.pinimg.com/1200x/03/ce/c0/03cec017e31769c66a82e28819915347.jpg" alt="...">
+      </div>
+      <div class="carousel-caption d-none d-md-block">
+        <h5>TOURNAMENTS HIGHLIGHTS</h5>
+        <p>World Series Winners</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="carousel-bg">
+        <img src="https://i.pinimg.com/1200x/03/9a/5d/039a5d65e9b88bb52f54e76944c5e01e.jpg" alt="...">
+      </div>
+      <div class="carousel-caption d-none d-md-block">
+        <h5>OVERALL WINNERS</h5>
+        <p>EVOS DIVINE Make 1st Position In FFWS</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+<style>
+.carousel-bg {
+  height: 800px;           /* 👈 background ka size control */
+  background: #000;        /* black background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-bg img {
+  height: 550px;           /* 👈 image ka apna size fix (laptop ke liye) */
+  width: auto;
+  object-fit: contain;
+}
+
+/* ✅ Mobile Fix for Carousel Images */
+@media (max-width: 768px) {
+  .carousel-bg {
+    height: 400px;
+  }
+
+  .carousel-bg img {
+    height: 250px;
+    width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-bg {
+    height: 300px;
+  }
+
+  .carousel-bg img {
+    height: 180px;
+    width: auto;
+  }
+}
+</style>
+
+
+<!-- OUR JOURNEY Section with Background Video -->
+<div class="journey-wrapper">
+  <video id="bg-video" autoplay loop muted>
+    <source src="{% static 'videos/smoke-fusion.1920x1080.mp4' %}" type="video/mp4">
+  </video>
+
+  <div class="journey-title">
+    <h2>OUR JOURNEY</h2>
+    <svg viewBox="0 0 165 9" fill="#ffbd09ff" xmlns="http://www.w3.org/2000/svg" class="title-decoration">
+      <path d="M129.4 0L121.28 8.12H0V0H129.4Z"></path>
+      <path d="M141.16 0L133.04 8.12H128.45L136.57 0H141.16Z"></path>
+      <path d="M152.92 0L144.8 8.12H140.2L148.33 0H152.92Z"></path>
+      <path d="M164.68 0L156.55 8.12H151.96L160.09 0H164.68Z"></path>
+    </svg>
+  </div>
+
+  <div class="journey-section">
+    <h3>Free Fire Tournaments</h3>
+    <p>
+      Our goal is to organize professional and exciting Free Fire tournaments.
+      This will not only raise the level of competition but also help players improve their performance.
+      Every player will get a chance to showcase their skills and experience the thrill of a real esports
+      environment.
+      The main aim of our journey is to provide every Free Fire enthusiast with a fair and exciting platform
+      where they can compete and truly enjoy the game.
+    </p>
+  </div>
+</div>
+
+
+<style>
+  /* ✅ Journey wrapper fix */
+  .journey-wrapper {
+    position: relative;
+    width: 100%;
+    min-height: 400px;
+    height: auto;
+    overflow: hidden;
+  }
+
+  #bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+  }
+
+  .journey-title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 180px 0 50px 200px;
+  }
+
+  .journey-title h2 {
+    margin: 0;
+    font-size: 60px;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: 2px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: uppercase;
+  }
+
+  .journey-title svg {
+    width: 300px;
+    height: auto;
+    margin-top: 10px;
+  }
+
+  .journey-section h3 {
+    font-size: 38px;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 80px 0 20px 0;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  .journey-section p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.75);
+    max-width: 700px;
+    margin: 0 auto 130px auto;  
+    text-align: center;         
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  /* ✅ Mobile fix for Journey */
+  @media (max-width: 768px) {
+    .journey-wrapper {
+      min-height: 300px;
+    }
+
+    .journey-title {
+      margin: 80px 0 30px 0;
+      align-items: center;
+    }
+
+    .journey-title h2 {
+      font-size: 32px;
+      text-align: center;
+    }
+
+    .journey-section h3 {
+      font-size: 24px;
+    }
+
+    .journey-section p {
+      font-size: 16px;
+      padding: 0 15px;
+    }
+  }
+</style>
+
+{% endblock body %}

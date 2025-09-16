@@ -1,0 +1,181 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Privacy Policy{% endblock title %}
+{% block body %}
+<!-- Privacy Policy — Full Page -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+  .policy-margin {
+    max-width: 1500px;
+    margin: 1px auto;
+    padding: 28px;
+    border-radius: 0px;
+    box-shadow: 0 6px 20px rgba(255, 0, 0, 1);
+  }
+
+  .policy-wrap {
+    font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 28px;
+    color: #111827;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(255, 0, 157, 1);
+    line-height: 1.65;
+  }
+
+  .policy-title {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .policy-sub {
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+  }
+
+  .policy-p {
+    margin-bottom: 16px;
+    font-size: 1rem;
+  }
+
+  .policy-link {
+    font-weight: 600;
+    text-decoration: none;
+    color: #0b5fff;
+  }
+
+  /* --- ICONS STYLING --- */
+  .contact-icons {
+    display: flex;
+    gap: 20px;        /* icons ke darmiyan space */
+    margin-top: 15px; /* thoda gap upar se */
+    flex-wrap: wrap;  /* agar screen choti ho to neeche aa jaye */
+  }
+
+  .contact-icons a {
+    display: inline-flex;
+    align-items: center;
+
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+  }
+   .contact-icons img.whatsapp-icon {
+  width: 105px;
+  height: 105px;
+}
+  .contact-icons img.youtube-icon {
+  width:88px;
+  height: 60px;
+}
+  .contact-icons img.email-icon {
+  width: 75px;
+  height: 70px;
+}
+
+
+  @media (max-width:600px) {
+    .policy-wrap {
+      padding: 20px;
+      margin: 20px;
+    }
+  }
+</style>
+
+<section class="policy-margin" aria-labelledby="policy-heading">
+  <section class="policy-wrap" aria-labelledby="policy-heading">
+    <h2 id="policy-heading" class="policy-title">Privacy Policy — REX-ESPORTS</h2>
+
+    <p class="policy-p">
+      At <strong>REX-ESPORTS</strong>, we value your privacy and are committed to protecting the personal information of our players, teams, and community members. This Privacy Policy explains how we collect, use, and safeguard your information when you participate in our gaming tournaments, access our platforms, or engage with our community.
+    </p>
+
+    <h3 class="policy-sub">1. Information We Collect</h3>
+    <p class="policy-p">We collect only essential information to organize and improve our services:</p>
+    <ul>
+      <li>Basic Registration Data: Name, contact number, email, and in-game ID.</li>
+      <li>Tournament Participation Data: Match history, scores, rankings, and prize details.</li>
+      <li>Payment Information: Processed securely via third-party gateways (we never store your financial details).</li>
+      <li>Community Interaction Data: Usernames or content from YouTube, Discord, and other official platforms.</li>
+    </ul>
+
+    <h3 class="policy-sub">2. How We Use Your Information</h3>
+    <p class="policy-p">Your data is used only for esports-related purposes, including:</p>
+    <ul>
+      <li>Registering you in tournaments and verifying eligibility.</li>
+      <li>Sending updates about schedules, results, and prize distribution.</li>
+      <li>Improving fair matchmaking and player experience.</li>
+      <li>Ensuring compliance with fair play and halal gaming principles.</li>
+    </ul>
+
+    <h3 class="policy-sub">3. Data Protection & Security</h3>
+    <ul>
+      <li>Data stored securely with restricted access.</li>
+      <li>Payments handled by verified third-party processors only.</li>
+      <li>Regular monitoring to prevent unauthorized access or misuse.</li>
+      <li>Players under 18 must have parental consent.</li>
+    </ul>
+
+    <h3 class="policy-sub">4. Fair Play & Halal Practices</h3>
+    <p class="policy-p">
+      REX-ESPORTS stands for integrity and respect. We strictly prohibit cheating, unethical behavior, and gambling-related content. Both casual gamers and professional teams are welcome in a safe, halal environment.
+    </p>
+
+    <h3 class="policy-sub">5. Sharing of Information</h3>
+    <ul>
+      <li>Shared only with partners/sponsors when required for event management.</li>
+      <li>Shared with prize distributors to verify and deliver winnings.</li>
+      <li>Disclosed when required by law or government authorities.</li>
+    </ul>
+
+    <h3 class="policy-sub">6. Your Rights</h3>
+    <ul>
+      <li>Request access to your stored personal data.</li>
+      <li>Correct or update your information anytime.</li>
+      <li>Withdraw from tournaments and request data deletion (where possible).</li>
+      <li>Opt out of promotional messages.</li>
+    </ul>
+
+    <h3 class="policy-sub">7. External Links</h3>
+    <p class="policy-p">Our platforms may contain links to third-party services like YouTube, Discord, and payment gateways. REX-ESPORTS is not responsible for their privacy practices.</p>
+
+    <h3 class="policy-sub">8. Contact Us</h3>
+    <p class="policy-p">For any queries or support, you can reach us through:</p>
+
+    <div class="contact-icons">
+      <!-- Email Logo -->
+      <a href="https://mail.google.com/mail/u/0/?hl=en#inbox" target="_blank">
+        <img src="{% static 'pics/kkk.webp' %}" alt="Email" class="email-icon"> Email
+      </a>
+
+      <!-- WhatsApp Logo -->
+     <!-- WhatsApp Logo -->
+<a href="https://wa.me/923274111372" target="_blank">
+  <img src="{% static 'pics/whatsapp-logo-transparent-free-png.webp' %}" 
+       alt="WhatsApp" class="whatsapp-icon"> WhatsApp
+</a>
+
+
+      <!-- YouTube Logo -->
+      <a href="https://www.youtube.com/@ShadowEx6.6" target="_blank">
+        <img src="{% static 'pics/R.jpeg' %}" alt="YouTube" class="youtube-icon"> YouTube
+      </a>
+    </div>
+
+    <h3 class="policy-sub">9. Policy Updates</h3>
+    <p class="policy-p">This Privacy Policy may be updated periodically. Please check this page for the latest version.</p>
+
+    <p class="policy-p">
+      ✅ By joining our tournaments, you agree to this Privacy Policy and become part of a community built on <strong>fair play, halal practices, and esports growth</strong>.
+    </p>
+  </section>
+</section>
+
+{% endblock body %}

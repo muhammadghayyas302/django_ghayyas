@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Contact{% endblock title %}
+{% block body %}
+
+<style>
+  /* Video section */
+  .video-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh; /* video section ke height flexible rakho */
+    overflow: hidden;
+  }
+
+  .video-section video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; /* video peeche chala jaye */
+  }
+
+  .form-container {
+    position: relative;
+    z-index: 5;
+    max-width: 700px;
+    margin: auto;
+    background: rgba(0, 0, 0, 0.6); /* halka black transparent */
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 50px;
+  }
+
+  h1, label {
+    color: white;
+  }
+
+  footer {
+    margin: 0;
+    padding: 15px 0;
+  }
+</style>
+
+<!-- Top wali image -->
+<div class="container-fluid px-0">
+  <img
+    src="https://static.vecteezy.com/system/resources/previews/023/846/914/large_2x/the-esports-athletes-is-playing-games-with-ai-generated-free-photo.jpg"
+    class="d-block w-100" style="height: 700px; object-fit: contain; background: #000;" alt="...">
+</div>
+
+<!-- Video aur form section -->
+<div class="video-section">
+  <video autoplay loop muted>
+    <source src="{% static 'videos/smoke-fusion.1920x1080.mp4' %}" type="video/mp4">
+  </video>
+
+  <div class="container py-5">
+    <h1 class="text-center" id="policy-heading" style="font-weight: 800;">CONTACT</h1>
+    <div class="form-container">
+      <form method="post" action="/contact">
+        {% csrf_token %}
+        <div class="mb-3">
+          <label for="name" class="form-label">Name:</label>
+          <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name">
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email address:</label>
+          <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email">
+        </div>
+        <div class="mb-3">
+          <label for="phone" class="form-label">Phone Number:</label>
+          <input type="phone" class="form-control" id="phone" name="phone" placeholder="Enter your phone number">
+        </div>
+        <div class="mb-3">
+          <label for="desc" class="form-label">Tell me what you want to contact me...</label>
+          <textarea class="form-control" id="desc" name="desc" rows="3"></textarea>
+        </div>
+        <button type="Submit" class="btn btn-primary">Submit</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+{% endblock body %}
